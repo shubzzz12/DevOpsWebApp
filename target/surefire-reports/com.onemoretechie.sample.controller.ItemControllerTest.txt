@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.onemoretechie.sample.controller.ItemControllerTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.745 s -- in com.onemoretechie.sample.controller.ItemControllerTest

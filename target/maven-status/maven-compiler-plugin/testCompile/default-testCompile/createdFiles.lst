@@ -1,0 +1,3 @@
+com\onemoretechie\sample\SampleWebAppApplicationTests.class
+com\onemoretechie\sample\controller\ItemControllerTest.class
+com\onemoretechie\sample\repository\ItemRepositoryTest.class

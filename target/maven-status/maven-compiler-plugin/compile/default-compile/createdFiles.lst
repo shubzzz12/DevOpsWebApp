@@ -1,0 +1,10 @@
+com\onemoretechie\sample\controller\ItemController.class
+com\onemoretechie\sample\domain\Item.class
+com\onemoretechie\sample\config\ObservabilityConfig.class
+com\onemoretechie\sample\repository\ItemRepository.class
+com\onemoretechie\sample\controller\ItemController$ErrorResponse.class
+com\onemoretechie\sample\controller\ItemController$ItemResponse.class
+com\onemoretechie\sample\controller\HealthController.class
+com\onemoretechie\sample\SampleWebAppApplication.class
+com\onemoretechie\sample\controller\ItemController$ItemRequest.class
+com\onemoretechie\sample\service\ItemService.class
